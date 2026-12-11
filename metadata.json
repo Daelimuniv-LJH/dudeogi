@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "닉네임만으로 바로 즐기는 30초 두더지 잡기 게임과 브라우저 상위 3등 랭킹 보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
